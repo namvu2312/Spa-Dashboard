@@ -1,0 +1,5 @@
+{
+  "name": "Spa Management Dashboard",
+  "description": "A web application to manage spa services, appointments, and clients, built with React, TypeScript, and Firebase.",
+  "requestFramePermissions": []
+}
